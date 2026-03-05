@@ -1,0 +1,28 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --ink:    #0f0e0d;
+  --paper:  #f5f0e8;
+  --cream:  #ede8de;
+  --gold:   #c8922a;
+  --gold2:  #e8b84b;
+  --rust:   #8b3a2a;
+  --muted:  #7a7060;
+  --error:  #c0392b;
+  --radius: 2px;
+}
+
+html, body, #root {
+  height: 100%;
+  font-family: 'DM Sans', sans-serif;
+  background: var(--paper);
+  color: var(--ink);
+  -webkit-font-smoothing: antialiased;
+}
+
+button { font-family: inherit; }
+input  { font-family: inherit; }
